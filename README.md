@@ -19,7 +19,7 @@ https://trizzybee.github.io/Workout-Tracker/
 
 ## Video
 
-- [Code Walkthrough]
+- https://youtu.be/qRhDzPj0JMY
 
 ## Features
 
