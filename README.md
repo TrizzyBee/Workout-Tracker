@@ -13,6 +13,8 @@ The program allows users to enter exercises, sets, repetitions, and weight. It c
 
 ## Try it live
 
+https://github.com/TrizzyBee/Workout-Tracker
+
 N/A - I attempted to run the program using GitHub Pages
 and PyScript, but encountered compatibility issues with
 Python's input function.
