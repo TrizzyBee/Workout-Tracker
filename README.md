@@ -11,7 +11,7 @@ I chose this project because I enjoy weightlifting and wanted to create a progra
 
 The program allows users to enter exercises, sets, repetitions, and weight. It calculates training volume for each exercise and displays a summary of the entire workout.
 
-**Try it live:** [Launch Workout Tracker](https://TrizzyBee.github.io/Workout-Tracker/)
+**Try it live:** [Launch Workout Tracker](https://trizzybee.github.io/Workout-Tracker/)
 
 ---
 
