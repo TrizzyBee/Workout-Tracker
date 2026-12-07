@@ -3,9 +3,6 @@
 # Description: Records exercises and calculates workout totals.
 # Author: Tristan Bentley
 # Date: December 6, 2026
-#
-# Citation: OpenAI ChatGPT (https://chatgpt.com/)
-# Assisted with project planning, code, and explanations.
 
 
 def getNumber(message, minimum):
