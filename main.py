@@ -1,4 +1,3 @@
-
 # Program: Workout Tracker
 # Description: Records exercises and calculates workout totals.
 # Author: Tristan Bentley
