@@ -19,7 +19,8 @@ https://trizzybee.github.io/Workout-Tracker/
 
 ## Video
 
-- https://youtu.be/qRhDzPj0JMY
+- https://youtu.be/qRhDzPj0JMY - Walkthrough
+- https://youtu.be/2Sx4DrDHiU0 - Demo
 
 ## Features
 
